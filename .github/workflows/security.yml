@@ -136,7 +136,7 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Scan Dockerfile (Config)
-        uses: aquasecurity/trivy-action@0.29.0
+        uses: aquasecurity/trivy-action@v0.36.0
         with:
           scan-type: 'config'
           hide-progress: true
@@ -175,7 +175,7 @@ jobs:
           echo "✅ Container security verified: Running as sible:1000"
 
       - name: Scan Container Image (Vulnerabilities)
-        uses: aquasecurity/trivy-action@0.29.0
+        uses: aquasecurity/trivy-action@v0.36.0
         with:
           image-ref: 'sible:${{ github.sha }}'
           format: 'sarif'
