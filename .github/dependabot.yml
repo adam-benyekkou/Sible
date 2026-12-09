@@ -1,0 +1,74 @@
+# Dependabot — Sible
+#
+# Écosystèmes réellement présents dans le dépôt (aucun n'est inventé) :
+# - npm            : `package.json` + `package-lock.json` à la racine (vitepress, vue, medium-zoom)
+# - pip            : `requirements.txt` à la racine (fastapi, uvicorn, sqlmodel, ansible-core, ...)
+# - docker         : `Dockerfile` à la racine
+# - github-actions : `.github/workflows/{deploy,e2e,deploy-docs,security}.yml`
+#
+# Les mises à jour majeures restent hors des groupes : une PR par majeure.
+version: 2
+updates:
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+      day: "monday"
+    open-pull-requests-limit: 5
+    commit-message:
+      prefix: "chore(deps)"
+    groups:
+      github-actions:
+        update-types:
+          - "minor"
+          - "patch"
+        patterns:
+          - "*"
+
+  - package-ecosystem: "npm"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+      day: "monday"
+    open-pull-requests-limit: 5
+    commit-message:
+      prefix: "chore(deps)"
+    groups:
+      npm:
+        update-types:
+          - "minor"
+          - "patch"
+        patterns:
+          - "*"
+
+  - package-ecosystem: "pip"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+      day: "monday"
+    open-pull-requests-limit: 5
+    commit-message:
+      prefix: "chore(deps)"
+    groups:
+      pip:
+        update-types:
+          - "minor"
+          - "patch"
+        patterns:
+          - "*"
+
+  - package-ecosystem: "docker"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+      day: "monday"
+    open-pull-requests-limit: 5
+    commit-message:
+      prefix: "chore(deps)"
+    groups:
+      docker:
+        update-types:
+          - "minor"
+          - "patch"
+        patterns:
+          - "*"
