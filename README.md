@@ -2,6 +2,8 @@
   <img src="docs/public/logo.png" alt="Sible Logo" width="150">
   <h1>Sible - Lightweight Ansible Orchestrator</h1>
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
   [![Documentation](https://img.shields.io/badge/docs-vitepress-blue)](https://adam-benyekkou.github.io/Sible/)
   [![License](https://img.shields.io/github/license/adam-benyekkou/Sible)](LICENSE)
   [![Python](https://img.shields.io/badge/python-3.11+-blue.svg)](https://www.python.org/downloads/)
